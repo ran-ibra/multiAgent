@@ -41,11 +41,6 @@ Product-focused CS graduate building **agentic AI demos** with Flowise + Ollama;
 * Prototyped an internal **multi-agent** demo (Flowise + Ollama) to automate content generation and support flows; containerized with **Docker** and documented for team hand-off. *(GitHub: github.com/ran-ibra/multiAgent)*
 
 ---
-
-## Arabic snippet (لو عايزة تضيفي سطر بالعربي)
-
-مشروع **Multi-Agent AI** باستخدام **Flowise + Ollama** (دوكر)، مع توثيق وملفات JSON جاهزة للاستيراد. *(GitHub: github.com/ran-ibra/multiAgent)*
-
 ---
 
 If you want, send me your current CV (Word/PDF) and I’ll place these exactly in the right spots + adjust formatting/line-length to keep it one page.
